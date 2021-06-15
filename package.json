@@ -1,80 +1,80 @@
 {
-    "name": "select2",
-    "version": "5.0.0-snapshot",
-    "description": "",
-    "main": "bridge/src/select25.tsx",
-    "scripts": {
-        "unit-tests": "jest --env=jsdom -c jest.unit.config.js",
-        "integration-tests": "jest -c jest.int.config.js",
-        "lint": "tslint '**/{src,test}/**/*.{ts,tsx}'",
-        "dev": "parcel dev/index.html -d dev/dist",
-        "dist": "rollup -c rollup.config.js"
-    },
-    "repository": {
-        "type": "git",
-        "url": "git+https://github.com/select2/select2.git"
-    },
-    "keywords": [],
-    "license": "MIT",
-    "bugs": {
-        "url": "https://github.com/select2/select2/issues"
-    },
-    "homepage": "https://github.com/select2/select2#readme",
-    "devDependencies": {
-        "@types/expect-puppeteer": "^3.3.3",
-        "@types/jest": "^24.9.1",
-        "@types/jest-environment-puppeteer": "^4.3.1",
-        "@types/puppeteer": "^1.20.6",
-        "babel-preset-env": "^1.7.0",
-        "babel-preset-preact": "^1.1.0",
-        "cssnano": "^4.1.10",
-        "husky": "^2.7.0",
-        "jest": "^24.9.0",
-        "jest-puppeteer": "^4.4.0",
-        "jest-serializer-html-string": "^1.0.1",
-        "lint-staged": "^8.2.1",
-        "npm-check-updates": "^3.2.2",
-        "parcel-bundler": "^1.12.4",
-        "preact-render-to-string": "^5.1.8",
-        "prettier": "^1.19.1",
-        "pretty": "^2.0.0",
-        "puppeteer": "^1.20.0",
-        "rollup": "^1.32.1",
-        "rollup-plugin-babel": "^4.4.0",
-        "rollup-plugin-commonjs": "^10.0.0",
-        "rollup-plugin-license": "^0.9.0",
-        "rollup-plugin-node-resolve": "^5.2.0",
-        "rollup-plugin-replace": "^2.2.0",
-        "rollup-plugin-scss": "^1.0.2",
-        "rollup-plugin-typescript": "^1.0.1",
-        "rollup-plugin-uglify": "^6.0.4",
-        "sass": "^1.26.5",
-        "ts-jest": "^24.3.0",
-        "tslib": "^1.12.0",
-        "tslint": "^5.20.1",
-        "tslint-config-prettier": "^1.18.0",
-        "typescript": "^3.9.2",
-        "typescript-tslint-plugin": "^0.4.0"
-    },
-    "dependencies": {
-        "preact": "^10.4.1"
-    },
-    "husky": {
-        "hooks": {
-            "pre-commit": "lint-staged && npm run dist && git add dist"
-        }
-    },
-    "lint-staged": {
-        "*.{tsx,ts}": [
-            "tslint --fix",
-            "git add"
-        ],
-        "*.{tsx,ts,js,jsx}": [
-            "jest --env=jsdom --bail --findRelatedTests -c jest.unit.config.js"
-        ],
-        "*.{js,css,scss,json,md,jsx,tsx,ts}": [
-            "prettier --write",
-            "git add"
-        ]
+  "name": "select2",
+  "version": "5.0.0-snapshot",
+  "description": "",
+  "main": "bridge/src/select25.tsx",
+  "scripts": {
+    "unit-tests": "jest --env=jsdom -c jest.unit.config.js",
+    "integration-tests": "jest -c jest.int.config.js",
+    "lint": "tslint '**/{src,test}/**/*.{ts,tsx}'",
+    "dev": "node init && parcel dev/index.html -d dev/dist",
+    "dist": "rollup -c rollup.config.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/select2/select2.git"
+  },
+  "keywords": [],
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/select2/select2/issues"
+  },
+  "homepage": "https://github.com/select2/select2#readme",
+  "devDependencies": {
+    "@types/expect-puppeteer": "^3.3.3",
+    "@types/jest": "^24.9.1",
+    "@types/jest-environment-puppeteer": "^4.3.1",
+    "@types/puppeteer": "^1.20.6",
+    "babel-preset-env": "^1.7.0",
+    "babel-preset-preact": "^1.1.0",
+    "cssnano": "^4.1.10",
+    "husky": "^2.7.0",
+    "jest": "^24.9.0",
+    "jest-puppeteer": "^4.4.0",
+    "jest-serializer-html-string": "^1.0.1",
+    "lint-staged": "^8.2.1",
+    "npm-check-updates": "^3.2.2",
+    "parcel-bundler": "^1.12.4",
+    "preact-render-to-string": "^5.1.8",
+    "prettier": "^1.19.1",
+    "pretty": "^2.0.0",
+    "puppeteer": "^1.20.0",
+    "rollup": "^1.32.1",
+    "rollup-plugin-babel": "^4.4.0",
+    "rollup-plugin-commonjs": "^10.0.0",
+    "rollup-plugin-license": "^0.9.0",
+    "rollup-plugin-node-resolve": "^5.2.0",
+    "rollup-plugin-replace": "^2.2.0",
+    "rollup-plugin-scss": "^1.0.2",
+    "rollup-plugin-typescript": "^1.0.1",
+    "rollup-plugin-uglify": "^6.0.4",
+    "sass": "^1.26.5",
+    "ts-jest": "^24.3.0",
+    "tslib": "^1.12.0",
+    "tslint": "^5.20.1",
+    "tslint-config-prettier": "^1.18.0",
+    "typescript": "^3.9.2",
+    "typescript-tslint-plugin": "^0.4.0"
+  },
+  "dependencies": {
+    "preact": "^10.4.1"
+  },
+  "husky": {
+    "hooks": {
+      "pre-commit": "lint-staged && npm run dist && git add dist"
     }
+  },
+  "lint-staged": {
+    "*.{tsx,ts}": [
+      "tslint --fix",
+      "git add"
+    ],
+    "*.{tsx,ts,js,jsx}": [
+      "jest --env=jsdom --bail --findRelatedTests -c jest.unit.config.js"
+    ],
+    "*.{js,css,scss,json,md,jsx,tsx,ts}": [
+      "prettier --write",
+      "git add"
+    ]
+  }
 }

@@ -1,5 +1,5 @@
 .idea
-.vscode
 .cache
 node_modules
 dev/dist
+config.bat
